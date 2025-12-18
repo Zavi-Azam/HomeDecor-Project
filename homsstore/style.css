@@ -1,0 +1,778 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@400;500;700&family=Poppins:wght@300;400;500&display=swap');
+
+:root{
+    --lg-font: 'Kaisei Tokumin', serif;
+    --sm-font: 'Poppins', sans-serif;
+    --pink: #e5345b;
+}
+body{
+    font-family: var(--sm-font);
+}
+
+/* button */
+.bg-primary{
+    background-color: var(--pink)!important;
+}
+
+.btn:not(.nav-btns button){
+    background-color: #fff;
+    color: rgb(85, 85, 85);
+    padding: 10px 28px;
+    border-radius: 25px;
+    border: 1px solid rgb(85, 85, 85);
+}
+.btn:not(.nav-btns button):hover{
+    background-color: var(--pink);
+    color: #fff;
+    border-color: var(--pink);
+}
+
+/* text color */
+.text-primary{
+    color: var(--pink)!important;
+}
+
+/* navbar */
+.navbar{
+    -webkit-box-shadow: 0 3px 9px 3px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 3px 9px 3px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand img{
+    width: 150px;
+}
+.navbar-brand span{
+    letter-spacing: 2px;
+    font-family: var(--lg-font);
+}
+.nav-link:hover{
+    color: var(--yellow)!important;
+}
+.nav-item{
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.05);
+}
+.navbar .navbar-toggler :focus{
+  box-shadow: none;
+} 
+/* header */
+
+h1 {
+    text-align: center;
+    margin-top: 20px;   /* upar ka gap */
+    margin-bottom: 20px; /* neeche ka gap */
+}
+
+
+@media screen and (min-width: 1200px) {
+    .col-lg-five {
+        flex: 0 0 20%;
+        max-width: 20%;
+    }
+}
+
+.product-section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .product-section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .product-card {
+      position: relative;
+      width: 250px;
+      height: 300px;
+      overflow: hidden;
+      border-radius: 12px;
+      background-color: white;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      padding: 15px;
+    }
+
+    .product-card:hover .overlay {
+      opacity: 1;
+    }
+
+    .price {
+      font-size: 22px;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    .buy-btn {
+      background-color: #ffcc00;
+      color: #333;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card:hover .buy-btn {
+      background-color: #ffb800;
+    }
+
+    .description {
+      font-size: 14px;
+      text-align: center;
+      margin-top: 10px;
+      font-weight: 300;
+    }
+
+/* Floating Back Button Styles */
+.floating-back-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ffcc00;
+  color: #333;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.floating-back-btn:hover {
+  background-color: #ffb800;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.floating-back-btn i {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+
+
+footer .brand{
+    font-family: var(--lg-font);
+    letter-spacing: 2px;
+  }
+  footer a{
+    -webkit-transition: color 0.3s ease;
+    -o-transition: color 0.3s ease;
+    transition: color 0.3s ease;
+  }
+  footer a:hover{
+    color: var(--pink)!important;
+  }
+      * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      
+      color: #333;
+    }
+
+   
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      padding: 5px 10px;
+    }
+
+    .product-section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .product-section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .product-card {
+      position: relative;
+      width: 250px;
+      height: 350px;
+      overflow: hidden;
+      border-radius: 12px;  /* Add rounded corners */
+      border: 2px solid #ddd;  /* Add border */
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+      background-color: white;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease; /* Add smooth transform and shadow transition */
+      margin-bottom: 20px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease; /* Smooth transition for image zoom effect */
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px); /* Slightly lift the card on hover */
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+    }
+
+    .product-card:hover img {
+      transform: scale(1.05); /* Slight zoom effect on image */
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7); /* Darker overlay */
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;  /* Align content at the bottom */
+      padding: 15px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .product-card:hover .overlay {
+      opacity: 1; /* Show overlay on hover */
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .description {
+      font-size: 14px;
+      margin-bottom: 15px;
+      height: 60px;
+      overflow: hidden;
+      opacity: 0.9;
+    }
+
+    .buy-btn {
+      background-color: #ffcc00;
+      color: #333;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      align-self: flex-start;
+    }
+
+    .product-card:hover .buy-btn {
+      background-color: #ffb800; /* Change button color on hover */
+    }
+
+    /* Floating Back Button Styles */
+.floating-back-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ffcc00;
+  color: #333;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.floating-back-btn:hover {
+  background-color: #ffb800;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.floating-back-btn i {
+  margin-right: 8px;
+  font-size: 18px;
+}
+  
+  /* media queries */
+  @media(min-width: 992px){
+    .nav-item{
+        border-bottom: none;
+    }
+  }
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px 40px;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      padding: 5px 10px;
+    }
+
+    .product-section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .product-section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .product-card {
+      position: relative;
+      width: 250px;
+      height: 350px;
+      overflow: hidden;
+      border-radius: 12px;  /* Add rounded corners */
+      border: 2px solid #ddd;  /* Add border */
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+      background-color: white;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease; /* Add smooth transform and shadow transition */
+      margin-bottom: 20px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease; /* Smooth transition for image zoom effect */
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px); /* Slightly lift the card on hover */
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+    }
+
+    .product-card:hover img {
+      transform: scale(1.05); /* Slight zoom effect on image */
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7); /* Darker overlay */
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;  /* Align content at the bottom */
+      padding: 15px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .product-card:hover .overlay {
+      opacity: 1; /* Show overlay on hover */
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .description {
+      font-size: 14px;
+      margin-bottom: 15px;
+      height: 60px;
+      overflow: hidden;
+      opacity: 0.9;
+    }
+
+    .buy-btn {
+      background-color: #ffcc00;
+      color: #333;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      align-self: flex-start;
+    }
+
+    .product-card:hover .buy-btn {
+      background-color: #ffb800; /* Change button color on hover */
+    }
+
+    /* Floating Back Button Styles */
+.floating-back-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ffcc00;
+  color: #333;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px 40px;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      padding: 5px 10px;
+    }
+
+    .product-section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .product-section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .product-card {
+      position: relative;
+      width: 250px;
+      height: 350px;
+      overflow: hidden;
+      border-radius: 12px;  /* Add rounded corners */
+      border: 2px solid #ddd;  /* Add border */
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+      background-color: white;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease; /* Add smooth transform and shadow transition */
+      margin-bottom: 20px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease; /* Smooth transition for image zoom effect */
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px); /* Slightly lift the card on hover */
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+    }
+
+    .product-card:hover img {
+      transform: scale(1.05); /* Slight zoom effect on image */
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7); /* Darker overlay */
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;  /* Align content at the bottom */
+      padding: 15px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .product-card:hover .overlay {
+      opacity: 1; /* Show overlay on hover */
+    }
+
+.sprice {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: red;
+      text-decoration: line-through;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .description {
+      font-size: 14px;
+      margin-bottom: 15px;
+      height: 60px;
+      overflow: hidden;
+      opacity: 0.9;
+    }
+
+    .buy-btn {
+      background-color: #ffcc00;
+      color: #333;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      align-self: flex-start;
+    }
+
+    .product-card:hover .buy-btn {
+      background-color: #ffb800; /* Change button color on hover */
+    }
+
+    /* Floating Back Button Styles */
+.floating-back-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ffcc00;
+  color: #333;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.floating-back-btn:hover {
+  background-color: #ffb800;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.floating-back-btn i {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+    .sale-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background-color: #f44336;
+      color: white;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 20px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+      letter-spacing: 0.5px;
+    }
+
+
+    footer {
+      background-color: #eee;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+.floating-back-btn:hover {
+  background-color: #ffb800;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.floating-back-btn i {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.floating-back-btn1 {
+  position: fixed; /* or adjust as needed */
+  bottom: 20px;
+  left: 20px;
+  display: inline-flex;
+  align-items: center;
+  background-color:  #ffb800;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  border-radius: 50px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: width 0.3s ease;
+  white-space: nowrap;
+  float: right;
+}
+
+.floating-back-btn1 i {
+  font-size: 16px;
+}
+
+/* Hide the text initially */
+.floating-back-btn1 .text {
+  margin-left: 8px;
+  opacity: 0;
+  max-width: 0;
+  transition: opacity 0.3s ease, max-width 0.3s ease;
+  overflow: hidden;
+}
+
+/* Show the text on hover */
+.floating-back-btn1:hover .text {
+  opacity: 1;
+  max-width: 200px; /* Set max width as needed */
+}
+
+
+  @media (min-width: 576px) { 
+    
+  }
